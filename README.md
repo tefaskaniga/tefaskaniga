@@ -1,10 +1,10 @@
 <div align="center">
 
 <!-- Header Wave Banner Animasi -->
-<img src="https://avatars.githubusercontent.com/u/367244385?v=4" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A192F,50:008080,100:00B4D8&height=220&section=header&text=TEFA%20PPLG&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=SMKN%203%20Pamekasan%20%E2%80%A2%20Software%20%26%20Game%20Development&descAlignY=58&descSize=18" width="100%" />
 
 <!-- Logo Utama -->
-<img src="./assets/logo-tefa-pplg.png" alt="Logo TEFA PPLG SMKN 3 Pamekasan" width="160" />
+<img src="https://avatars.githubusercontent.com/u/367244385?v=4" alt="Logo TEFA PPLG SMKN 3 Pamekasan" width="160" />
 
 <br/><br/>
 
