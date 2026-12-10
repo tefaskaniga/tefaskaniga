@@ -1,67 +1,9 @@
 <div align="center">
 
 <!-- Header Wave Banner Animasi -->
-<svg width="100%" height="220" viewBox="0 0 1200 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    
-    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0A192F" />
-      <stop offset="50%" stop-color="#008080" />
-      <stop offset="100%" stop-color="#00B4D8" />
-    </linearGradient>
-
-    
-    <path id="wavePath" d="M 0 150 Q 300 100 600 150 T 1200 150 T 1800 150 T 2400 150 L 2400 0 L 0 0 Z" />
-  </defs>
-
-  <style>
-    .wave-back {
-      animation: moveWave 14s linear infinite;
-      opacity: 0.45;
-    }
-    .wave-front {
-      animation: moveWave 9s linear infinite;
-    }
-    .title {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 64px;
-      font-weight: 800;
-      fill: #ffffff;
-      letter-spacing: 2px;
-      opacity: 0;
-      animation: fadeUp 1s ease-out forwards;
-    }
-    .subtitle {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 19px;
-      font-weight: 500;
-      fill: #e0f7fa;
-      letter-spacing: 1px;
-      opacity: 0;
-      animation: fadeUp 1s ease-out 0.3s forwards;
-    }
-
-    @keyframes moveWave {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-1200px); }
-    }
-
-    @keyframes fadeUp {
-      0% { opacity: 0; transform: translateY(12px); }
-      100% { opacity: 1; transform: translateY(0); }
-    }
-  </style>
-
-  
-  <use href="#wavePath" fill="url(#bgGrad)" class="wave-back" y="15" />
-
-  
-  <use href="#wavePath" fill="url(#bgGrad)" class="wave-front" />
-
-  
-  <text x="50%" y="85" text-anchor="middle" class="title">TEFA PPLG</text>
-  <text x="50%" y="125" text-anchor="middle" class="subtitle">SMKN 3 Pamekasan • Software &amp; Game Development</text>
-</svg>
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=850&height=80&lines=TEFA+PPLG+SMKN+3+PAMEKASAN;Software+%26+Game+Development;Teaching+Factory+Innovation+Hub" alt="Typing SVG" />
+</div>
 
 <!-- Logo Utama -->
 <img src="https://avatars.githubusercontent.com/u/367244385?v=4" alt="Logo TEFA PPLG SMKN 3 Pamekasan" width="160" />
