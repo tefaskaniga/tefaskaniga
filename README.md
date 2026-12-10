@@ -1,23 +1,19 @@
 <div align="center">
 
-<!-- Header Wave Banner Animasi -->
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=36&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=850&height=80&lines=TEFA+PPLG+SMKN+3+PAMEKASAN;Software+%26+Game+Development;Teaching+Factory+Innovation+Hub" alt="Typing SVG" />
 </div>
 
-<!-- Logo Utama -->
 <img src="https://avatars.githubusercontent.com/u/367244385?v=4" alt="Logo TEFA PPLG SMKN 3 Pamekasan" width="160" />
 
 <br/><br/>
 
-<!-- Animasi Teks Mengetik (Typing SVG) -->
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=70&lines=Teaching+Factory+Pengembangan+Perangkat+Lunak+%26+Gim;Inovasi+Digital+%7C+Standar+Industri+%7C+Karya+Anak+Bangsa" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<!-- Badges Status & Informasi -->
 <p>
   <img src="https://img.shields.io/badge/Status-Active%20Production-00C853?style=for-the-badge&logo=githubactions&logoColor=white" alt="Status" />
   <img src="https://img.shields.io/badge/Focus-Web%20%7C%20Mobile%20%7C%20Game-0077B6?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Focus" />
